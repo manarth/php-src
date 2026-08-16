@@ -118,6 +118,8 @@ PHPAPI php_basic_globals basic_globals;
 # include <sanitizer/msan_interface.h>
 #endif
 
+PHPAPI zend_class_entry *comparison_result_ce;
+
 typedef struct _user_tick_function_entry {
 	zend_fcall_info_cache fci_cache;
 	zval *params;
@@ -296,6 +298,7 @@ PHP_MINIT_FUNCTION(basic) /* {{{ */
 
 	rounding_mode_ce = register_class_RoundingMode();
 	sort_direction_ce = register_class_SortDirection();
+	comparison_result_ce = register_class_ComparisonResult();
 
 	BASIC_MINIT_SUBMODULE(var)
 	BASIC_MINIT_SUBMODULE(file)

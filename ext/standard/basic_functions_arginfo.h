@@ -1,5 +1,5 @@
 /* This is a generated file, edit basic_functions.stub.php instead.
- * Stub hash: cf2ea35cd867f7091ee1fcf83bbfb543b51e5786
+ * Stub hash: e8d516371a1cc3c04c725fddfbda478876736087
  * Has decl header: yes */
 
 ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_set_time_limit, 0, 1, _IS_BOOL, 0)
@@ -4074,6 +4074,29 @@ static zend_class_entry *register_class_SortDirection(void)
 	zend_enum_add_case_cstr(class_entry, "Ascending", NULL);
 
 	zend_enum_add_case_cstr(class_entry, "Descending", NULL);
+
+	return class_entry;
+}
+
+static zend_class_entry *register_class_ComparisonResult(void)
+{
+	zend_class_entry *class_entry = zend_register_internal_enum("ComparisonResult", IS_LONG, NULL);
+
+	zval enum_case_LessThan_value;
+	ZVAL_LONG(&enum_case_LessThan_value, -1);
+	zend_enum_add_case_cstr(class_entry, "LessThan", &enum_case_LessThan_value);
+
+	zval enum_case_Equals_value;
+	ZVAL_LONG(&enum_case_Equals_value, 0);
+	zend_enum_add_case_cstr(class_entry, "Equals", &enum_case_Equals_value);
+
+	zval enum_case_GreaterThan_value;
+	ZVAL_LONG(&enum_case_GreaterThan_value, 1);
+	zend_enum_add_case_cstr(class_entry, "GreaterThan", &enum_case_GreaterThan_value);
+
+	zval enum_case_Uncomparable_value;
+	ZVAL_LONG(&enum_case_Uncomparable_value, 2);
+	zend_enum_add_case_cstr(class_entry, "Uncomparable", &enum_case_Uncomparable_value);
 
 	return class_entry;
 }

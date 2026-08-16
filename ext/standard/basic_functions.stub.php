@@ -96,6 +96,13 @@ enum SortDirection {
     case Descending;
 }
 
+enum ComparisonResult : int {
+    case LessThan = -1;
+    case Equals = 0;
+    case GreaterThan = 1;
+    case Uncomparable = 2;
+}
+
 /**
  * @var int
  * @cvalue PHP_CASE_LOWER
