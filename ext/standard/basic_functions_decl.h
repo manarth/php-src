@@ -1,13 +1,20 @@
 /* This is a generated file, edit basic_functions.stub.php instead.
- * Stub hash: cf2ea35cd867f7091ee1fcf83bbfb543b51e5786 */
+ * Stub hash: e8d516371a1cc3c04c725fddfbda478876736087 */
 
-#ifndef ZEND_BASIC_FUNCTIONS_DECL_cf2ea35cd867f7091ee1fcf83bbfb543b51e5786_H
-#define ZEND_BASIC_FUNCTIONS_DECL_cf2ea35cd867f7091ee1fcf83bbfb543b51e5786_H
+#ifndef ZEND_BASIC_FUNCTIONS_DECL_e8d516371a1cc3c04c725fddfbda478876736087_H
+#define ZEND_BASIC_FUNCTIONS_DECL_e8d516371a1cc3c04c725fddfbda478876736087_H
 
 typedef enum zend_enum_SortDirection {
 	ZEND_ENUM_SortDirection_Ascending = 1,
 	ZEND_ENUM_SortDirection_Descending = 2,
 } zend_enum_SortDirection;
+
+typedef enum zend_enum_ComparisonResult {
+	ZEND_ENUM_ComparisonResult_LessThan = 1,
+	ZEND_ENUM_ComparisonResult_Equals = 2,
+	ZEND_ENUM_ComparisonResult_GreaterThan = 3,
+	ZEND_ENUM_ComparisonResult_Uncomparable = 4,
+} zend_enum_ComparisonResult;
 
 typedef enum zend_enum_RoundingMode {
 	ZEND_ENUM_RoundingMode_HalfAwayFromZero = 1,
@@ -20,4 +27,4 @@ typedef enum zend_enum_RoundingMode {
 	ZEND_ENUM_RoundingMode_PositiveInfinity = 8,
 } zend_enum_RoundingMode;
 
-#endif /* ZEND_BASIC_FUNCTIONS_DECL_cf2ea35cd867f7091ee1fcf83bbfb543b51e5786_H */
+#endif /* ZEND_BASIC_FUNCTIONS_DECL_e8d516371a1cc3c04c725fddfbda478876736087_H */
